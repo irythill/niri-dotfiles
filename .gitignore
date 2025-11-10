@@ -1,0 +1,44 @@
+# OS and Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Personal data (should not be in repo)
+**/secrets/
+**/private/
+**/*credentials*
+**/*password*
+**/*token*
+
+# Cache
+.cache/
+*.cache
+
+# Build artifacts
+*.o
+*.pyc
+__pycache__/
+
+# Large binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# System specific
+.directory
+.Trash-*
+

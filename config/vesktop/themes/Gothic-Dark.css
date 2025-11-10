@@ -1,0 +1,270 @@
+/**
+ * @name Gothic Dark
+ * @description Monochromatic gothic theme inspired by mask and crow aesthetics
+ * @author dxt
+ * @version 1.0
+ */
+
+/* Import base midnight theme for structure */
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+/* Gothic Dark Color Palette */
+:root {
+    --colors: on;
+
+    /* Ultra Dark Backgrounds */
+    --bg-1: #0a0a0a;  /* Darkest - buttons clicked */
+    --bg-2: #121212;  /* Very dark - buttons */
+    --bg-3: #181818;  /* Dark - spacing/secondary */
+    --bg-4: #0f0f0f;  /* Main background */
+    
+    /* Interactive States */
+    --hover: #252525;    /* Hover state */
+    --active: #303030;   /* Active/selected */
+    --active-2: #1a1a1a; /* Secondary active */
+    --message-hover: #1a1a1a;
+    
+    /* Text Colors - Monochromatic */
+    --text-0: #0a0a0a;   /* Text on colored elements */
+    --text-1: #f0f0f0;   /* Primary text - bright white */
+    --text-2: #e8e8e8;   /* Headings - soft white */
+    --text-3: #e0e0e0;   /* Normal text */
+    --text-4: #b0b0b0;   /* Muted text */
+    --text-5: #808080;   /* Very muted - timestamps */
+    
+    /* Accent Colors - Gothic Blue/Gray */
+    --accent-1: #3d4758; /* Primary accent - dark blue-gray */
+    --accent-2: #2d3748; /* Secondary accent */
+    --accent-3: #4d5868; /* Tertiary accent */
+    --accent-4: #5d6878; /* Light accent */
+    --accent-5: #6d7888; /* Lighter accent */
+    
+    /* Semantic Colors - Subdued */
+    --success: #2d5016;  /* Dark green */
+    --danger: #6b1818;   /* Dark red */
+    --warning: #6b5416;  /* Dark yellow/gold */
+    
+    /* Status Colors - Monochromatic with slight tints */
+    --online: #4a5568;   /* Blue-gray */
+    --idle: #6b6420;     /* Yellow-gray */
+    --dnd: #6b2020;      /* Red-gray */
+    --offline: #404040;  /* Pure gray */
+    --streaming: #4a3568; /* Purple-gray */
+    
+    /* Borders and Dividers */
+    --border-1: #353535; /* Subtle borders */
+    --border-2: #404040; /* Medium borders */
+    --border-3: #4a4a4a; /* Visible borders */
+    
+    /* Scrollbar - Ultra minimal */
+    --scrollbar-1: #252525;
+    --scrollbar-2: #303030;
+    
+    /* Mention/Highlight - Subtle */
+    --mention-txt: #e8e8e8;
+    --mention-bg: #2d3748;
+    --mention-overlay: #3d475820;
+    --mention-hover: #3d475840;
+    
+    /* Code Blocks - Slightly lighter */
+    --code-bg: #1a1a1a;
+    
+    /* User Profile Accent - Gothic touch */
+    --profile-accent: #3d4758;
+}
+
+/* Additional Gothic Customizations */
+
+/* Smoother, more subtle transitions */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+/* Subtle box shadows for depth */
+.container_b2ce3c,
+.content_a6cd87,
+.sidebar_a4d4d9 {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Message containers - subtle elevation */
+.message_d5deea {
+    border-left: 2px solid transparent;
+}
+
+.message_d5deea:hover {
+    background: var(--message-hover);
+    border-left: 2px solid var(--border-2);
+}
+
+/* User mentions - gothic accent */
+.mention {
+    background: var(--mention-bg) !important;
+    color: var(--text-1) !important;
+    border-radius: 3px;
+    padding: 0 2px;
+}
+
+/* Buttons - monochromatic with subtle hover */
+button {
+    background: var(--bg-2);
+    color: var(--text-2);
+    border: 1px solid var(--border-1);
+}
+
+button:hover {
+    background: var(--hover);
+    border-color: var(--border-2);
+}
+
+/* Scrollbars - ultra minimal */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-2);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--border-2);
+}
+
+/* Input fields - clean gothic look */
+.input_d266e7,
+.inputDefault_f8bc26 {
+    background: var(--bg-2) !important;
+    border: 1px solid var(--border-1) !important;
+    color: var(--text-1) !important;
+}
+
+.input_d266e7:focus,
+.inputDefault_f8bc26:focus {
+    border-color: var(--accent-1) !important;
+}
+
+/* Channel list - clean and minimal */
+.container_f2f2ca {
+    background: var(--bg-3);
+}
+
+/* Server list - darker */
+.guilds_a4d4d9 {
+    background: var(--bg-1);
+}
+
+/* Chat area - main dark */
+.chatContent_f087cb {
+    background: var(--bg-4);
+}
+
+/* User panel - subtle */
+.panels_c5fbe5 {
+    background: var(--bg-2);
+    border-top: 1px solid var(--border-1);
+}
+
+/* Gothic accent on selections */
+[class*="selected"],
+[class*="Selected"] {
+    background: var(--accent-2) !important;
+}
+
+/* Reaction counts - minimal */
+.reaction_ce80d0 {
+    background: var(--bg-2);
+    border: 1px solid var(--border-1);
+}
+
+.reaction_ce80d0:hover {
+    background: var(--hover);
+    border-color: var(--accent-1);
+}
+
+/* Embedded content - subtle frame */
+.embed_a3a4ae {
+    background: var(--bg-2);
+    border-left: 3px solid var(--accent-1);
+}
+
+/* Voice channel users - clean */
+.voiceUser_b50914 {
+    background: transparent;
+}
+
+.voiceUser_b50914:hover {
+    background: var(--hover);
+}
+
+/* Modals and popups - elevated */
+.modal_b3c4a6,
+.menu_dc52c6 {
+    background: var(--bg-2);
+    border: 1px solid var(--border-2);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* Search results - clean */
+.searchResult_c00905 {
+    background: var(--bg-3);
+}
+
+.searchResult_c00905:hover {
+    background: var(--hover);
+}
+
+/* Emoji picker - gothic */
+.emojiPicker_c49e61 {
+    background: var(--bg-2);
+}
+
+/* Settings sidebar - darker */
+.sidebarRegion_c25c6d {
+    background: var(--bg-1);
+}
+
+/* Role colors - desaturated for gothic look */
+[class*="role"] {
+    filter: saturate(0.6);
+}
+
+/* Timestamps - very subtle */
+.timestamp_cdbd93 {
+    color: var(--text-5);
+    font-size: 0.7rem;
+}
+
+/* Dividers - minimal */
+.divider_c5fbe5 {
+    border-color: var(--border-1);
+}
+
+/* Tooltips - clean */
+[class*="tooltip"] {
+    background: var(--bg-1);
+    border: 1px solid var(--border-2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Remove colorful gradients - keep it gothic */
+[class*="gradient"],
+[class*="Gradient"] {
+    background: var(--bg-3) !important;
+}
+
+/* Profile badges - monochrome */
+[class*="profileBadge"] {
+    filter: grayscale(0.8);
+}
+
+/* Nitro upsells - minimal */
+.premiumFeature_abaf81 {
+    background: var(--bg-2);
+    border: 1px solid var(--border-1);
+}
+
